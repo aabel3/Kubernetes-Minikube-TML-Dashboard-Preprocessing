@@ -6,7 +6,7 @@ A hands-on containers lab that extends the Docker **Transactional Machine Learni
 ![Stack](https://img.shields.io/badge/Stack-Kafka%20%7C%20MariaDB%20%7C%20tmux%20%7C%20Python-blue)
 ![Host](https://img.shields.io/badge/Host-Ubuntu%20VM-E95420)
 
-**Last updated:** November 2026
+**Last updated:** November 15 2026
 
 ---
 
